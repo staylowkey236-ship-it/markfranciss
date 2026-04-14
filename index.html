@@ -1,0 +1,252 @@
+import { motion } from 'framer-motion';
+
+export default function MarkFrancisPortfolioWebsite() {
+  const skills = [
+    'Graphic Design',
+    'Video Editing',
+    'IT Technical Support',
+    'Digital Content Creation',
+    'Microsoft Word & PowerPoint',
+    'Communication Skills',
+    'Teamwork',
+    'Time Management',
+  ];
+
+  const experiences = [
+    {
+      company: 'Municipal Government of Piddig',
+      role: 'IT | Video Editor | Graphics Designer',
+      date: 'July 2025 – April 2026',
+      points: [
+        'IT support for office systems',
+        'Designed posters and official graphics',
+        'Edited videos for events and campaigns',
+        'Maintained digital content',
+        'Troubleshot technical issues',
+      ],
+    },
+    {
+      company: 'City Government of Laoag',
+      role: 'Technical Support / Hardware Technician',
+      date: 'March 2024 – June 2024',
+      points: [
+        'Maintained printers and scanners',
+        'Troubleshot technical problems',
+        'Assisted IT team and system setup',
+        'Managed equipment for outreach programs',
+        'Digitized documents',
+      ],
+    },
+    {
+      company: 'Printnook',
+      role: 'Printing Services Assistant',
+      date: 'Feb 2019 – March 2019',
+      points: [
+        'Checked print quality and errors',
+        'Maintained machines',
+        'Resolved printing issues',
+        'Operated printing equipment',
+      ],
+    },
+  ];
+
+  return (
+    <div className="min-h-screen overflow-hidden bg-[radial-gradient(circle_at_top,_#1e293b_0%,_#020617_45%,_#000000_100%)] text-white">
+      <div className="absolute inset-0 opacity-20">
+        <div className="absolute -left-20 top-10 h-72 w-72 rounded-full bg-amber-400 blur-3xl" />
+        <div className="absolute right-0 top-32 h-80 w-80 rounded-full bg-sky-400 blur-3xl" />
+        <div className="absolute bottom-0 left-1/3 h-72 w-72 rounded-full bg-fuchsia-500 blur-3xl" />
+      </div>
+
+      <section className="relative mx-auto max-w-7xl px-6 pb-12 pt-16">
+        <div className="grid items-center gap-10 lg:grid-cols-[1.1fr_0.9fr]">
+          <motion.div
+            initial={{ opacity: 0, y: 24 }}
+            animate={{ opacity: 1, y: 0 }}
+            transition={{ duration: 0.6 }}
+            className="relative z-10"
+          >
+            <div className="mb-4 inline-flex rounded-full border border-white/15 bg-white/10 px-4 py-2 text-xs font-semibold uppercase tracking-[0.3em] text-amber-300 backdrop-blur">
+              Portfolio Website
+            </div>
+            <h1 className="max-w-3xl text-4xl font-black leading-tight tracking-tight sm:text-5xl lg:text-6xl">
+              Mark Francis C. Olivar
+            </h1>
+            <p className="mt-4 max-w-2xl text-base leading-8 text-slate-300 sm:text-lg">
+              Medical Technology Aspirant, IT Support, Video Editor, and Graphics Designer with a clean, modern, and professional digital portfolio.
+            </p>
+
+            <div className="mt-8 flex flex-wrap gap-3">
+              <div className="rounded-full border border-amber-300/30 bg-amber-300/10 px-4 py-2 text-sm text-amber-200 backdrop-blur">
+                Available for Work
+              </div>
+              <div className="rounded-full border border-white/10 bg-white/5 px-4 py-2 text-sm text-slate-200 backdrop-blur">
+                Piddig, Ilocos Norte
+              </div>
+            </div>
+          </motion.div>
+
+          <motion.div
+            initial={{ opacity: 0, scale: 0.96 }}
+            animate={{ opacity: 1, scale: 1 }}
+            transition={{ duration: 0.7 }}
+            className="relative z-10 flex justify-center lg:justify-end"
+          >
+            <div className="relative">
+              <div className="absolute -inset-6 rounded-[2rem] bg-gradient-to-br from-amber-300/30 via-white/10 to-sky-400/20 blur-2xl" />
+              <div className="absolute inset-0 scale-110 rounded-[2rem] bg-[url('/mnt/data/00bd5ec0-a394-43d5-8ab1-367b0283c767.jpg')] bg-cover bg-center opacity-35 blur-2xl" />
+              <motion.div
+                whileHover={{ y: -8, scale: 1.03, rotate: -1 }}
+                transition={{ type: 'spring', stiffness: 260, damping: 18 }}
+                className="relative overflow-hidden rounded-[2rem] border border-white/15 bg-white/10 p-3 shadow-2xl backdrop-blur-xl"
+              >
+                <img
+                  src="/mnt/data/00bd5ec0-a394-43d5-8ab1-367b0283c767.jpg"
+                  onError={(e) => e.currentTarget.src='https://via.placeholder.com/320x420?text=Profile'}
+                  alt="Mark Francis"
+                  className="h-[420px] w-[320px] rounded-[1.5rem] object-cover shadow-2xl"
+                />
+                <div className="absolute inset-x-0 bottom-0 h-32 bg-gradient-to-t from-slate-950/70 to-transparent" />
+              </motion.div>
+            </div>
+          </motion.div>
+        </div>
+      </section>
+
+      <section className="relative mx-auto max-w-7xl px-6 pb-16">
+        <div className="grid gap-8 lg:grid-cols-[320px_1fr]">
+          <motion.aside
+            initial={{ opacity: 0, x: -18 }}
+            animate={{ opacity: 1, x: 0 }}
+            transition={{ duration: 0.6, delay: 0.1 }}
+            className="space-y-6"
+          >
+            <div className="rounded-[2rem] border border-white/10 bg-white/10 p-6 shadow-xl backdrop-blur-xl">
+              <h3 className="text-lg font-bold text-amber-300">Contact</h3>
+              <div className="mt-4 space-y-3 text-sm text-slate-200">
+                <p>📍 Brgy. 2, Anao, Piddig, Ilocos Norte</p>
+                <p>📞 +63 998 160 0079</p>
+                <p className="break-all">📧 Kikoolivar11111@gmail.com</p>
+                <p>🎂 July 11, 2002</p>
+              </div>
+            </div>
+
+            <div className="rounded-[2rem] border border-white/10 bg-white/10 p-6 shadow-xl backdrop-blur-xl">
+              <h3 className="text-lg font-bold text-amber-300">Skills</h3>
+              <div className="mt-4 flex flex-wrap gap-2">
+                {skills.map((s) => (
+                  <motion.span
+                    whileHover={{ scale: 1.06 }}
+                    key={s}
+                    className="rounded-full border border-white/10 bg-slate-900/70 px-3 py-1.5 text-xs text-slate-100"
+                  >
+                    {s}
+                  </motion.span>
+                ))}
+              </div>
+            </div>
+
+            <div className="rounded-[2rem] border border-white/10 bg-gradient-to-br from-amber-300/15 to-white/5 p-6 shadow-xl backdrop-blur-xl">
+              <h3 className="text-lg font-bold text-amber-200">Profile Highlight</h3>
+              <p className="mt-3 text-sm leading-7 text-slate-200">
+                Dedicated to technical support, creative editing, and professional digital design with a polished modern presentation.
+              </p>
+            </div>
+          </motion.aside>
+
+          <motion.main
+            initial={{ opacity: 0, y: 20 }}
+            animate={{ opacity: 1, y: 0 }}
+            transition={{ duration: 0.65, delay: 0.15 }}
+            className="space-y-8"
+          >
+            <div className="rounded-[2rem] border border-white/10 bg-white/95 p-7 text-slate-900 shadow-2xl">
+              <h2 className="text-2xl font-bold sm:text-3xl">About Me</h2>
+              <p className="mt-4 text-sm leading-8 text-slate-700 sm:text-base">
+                I am Mark Francis C. Olivar, a dedicated individual with experience in IT support, video editing, and graphic design. I focus on delivering quality work, maintaining professionalism, and continuously improving my technical and creative skills.
+              </p>
+            </div>
+
+            <div className="rounded-[2rem] border border-white/10 bg-white/95 p-7 text-slate-900 shadow-2xl">
+              <div className="flex items-center justify-between gap-4">
+                <h2 className="text-2xl font-bold sm:text-3xl">Work Experience</h2>
+                <div className="hidden rounded-full bg-slate-100 px-4 py-2 text-xs font-semibold uppercase tracking-[0.2em] text-slate-500 sm:block">
+                  Professional Journey
+                </div>
+              </div>
+
+              <div className="mt-8 space-y-6">
+                {experiences.map((job, index) => (
+                  <motion.div
+                    key={job.company}
+                    whileHover={{ y: -4 }}
+                    className="relative rounded-[1.5rem] border border-slate-200 bg-gradient-to-br from-white to-slate-50 p-5 shadow-sm"
+                  >
+                    <div className="absolute left-0 top-0 h-full w-1 rounded-l-[1.5rem] bg-gradient-to-b from-amber-400 to-sky-500" />
+                    <div className="pl-3">
+                      <div className="flex flex-col gap-2 sm:flex-row sm:items-start sm:justify-between">
+                        <div>
+                          <h3 className="text-lg font-bold">{job.company}</h3>
+                          <p className="text-sm font-medium text-slate-600">{job.role}</p>
+                        </div>
+                        <span className="rounded-full bg-amber-100 px-3 py-1 text-xs font-semibold text-amber-800">
+                          {job.date}
+                        </span>
+                      </div>
+                      <ul className="mt-4 space-y-2 text-sm leading-7 text-slate-700">
+                        {job.points.map((p) => (
+                          <li key={p}>• {p}</li>
+                        ))}
+                      </ul>
+                    </div>
+                  </motion.div>
+                ))}
+              </div>
+            </div>
+
+            <div className="grid gap-8 xl:grid-cols-2">
+              <div className="rounded-[2rem] border border-white/10 bg-white/95 p-7 text-slate-900 shadow-2xl">
+                <h2 className="text-2xl font-bold">Education</h2>
+                <div className="mt-6 space-y-5">
+                  <div className="rounded-2xl bg-slate-50 p-4">
+                    <h3 className="font-bold">Divine Word College of Laoag</h3>
+                    <p className="text-sm text-slate-600">Bachelor of Science in Information Technology</p>
+                    <p className="mt-1 text-sm text-slate-500">2020 – 2024</p>
+                    <ul className="mt-3 space-y-1 text-sm text-slate-700">
+                      <li>• Dean’s Lister</li>
+                      <li>• Academic Excellence</li>
+                    </ul>
+                  </div>
+                  <div className="rounded-2xl bg-slate-50 p-4">
+                    <h3 className="font-bold">Divine Word College of Laoag</h3>
+                    <p className="text-sm text-slate-600">Senior High School</p>
+                    <p className="mt-1 text-sm text-slate-500">2017 – 2019</p>
+                    <ul className="mt-3 space-y-1 text-sm text-slate-700">
+                      <li>• Academic Excellence</li>
+                    </ul>
+                  </div>
+                </div>
+              </div>
+
+              <div className="space-y-8">
+                <div className="rounded-[2rem] border border-white/10 bg-white/95 p-7 text-slate-900 shadow-2xl">
+                  <h2 className="text-2xl font-bold">Career Objective</h2>
+                  <p className="mt-4 text-sm leading-8 text-slate-700">
+                    To apply my technical skills and creativity in a professional environment while continuously learning and growing.
+                  </p>
+                </div>
+
+                <div className="rounded-[2rem] border border-amber-300/30 bg-gradient-to-br from-amber-50 to-sky-50 p-7 text-slate-900 shadow-2xl">
+                  <h2 className="text-2xl font-bold">Creative Edge</h2>
+                  <p className="mt-4 text-sm leading-8 text-slate-700">
+                    A modern portfolio built with a cinematic profile presentation, smooth hover interactions, glass-style cards, and a clean premium layout.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </motion.main>
+        </div>
+      </section>
+    </div>
+  );
+}
